@@ -1,7 +1,7 @@
 # SET4NPL OpenProject fork
 
 This repository is SET4NPL's GPLv3 fork of OpenProject. The production branch
-`set4npl-17.9` starts at the upstream `v17.9.6` tag. The earlier production
+`set4npl-17.9.11` starts at the upstream `v17.9.11` tag. The earlier production
 release, `17.7.2-set4npl.2`, is retained on `set4npl-17.7` for recovery with a
 matching pre-upgrade database and attachment backup.
 
@@ -53,7 +53,7 @@ Entitlement does not automatically expose data. An administrator must enable
 the MCP server and its individual tools/resources under Administration. MCP
 clients must authenticate with a personal API token or OAuth token carrying the
 `mcp` scope, and normal OpenProject visibility rules still apply. The MCP tools
-shipped in OpenProject 17.9.6 include work-package, comment, relation and
+shipped in OpenProject 17.9.11 include work-package, comment, relation and
 time-entry writes. Review the enabled tools during deployment; new tool
 configurations are enabled by the upstream seeder by default.
 
@@ -71,7 +71,7 @@ Build a production image from the repository root:
 
 ```bash
 docker build -f docker/prod/Dockerfile --target slim \
-  -t ghcr.io/set4npl/openproject:17.9.6-set4npl.2 .
+  -t ghcr.io/set4npl/openproject:17.9.11-set4npl.1 .
 ```
 
 For an all-in-one image matching OpenProject's bundled deployment shape, use
