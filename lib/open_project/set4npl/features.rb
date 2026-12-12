@@ -23,6 +23,7 @@ module OpenProject
           capture_external_links
           define_custom_style
           gantt_pdf_export
+          internal_comments
           mcp_server
           placeholder_users
           portfolio_management

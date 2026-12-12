@@ -17,6 +17,7 @@ repository:
 - Custom theme, logo, favicon and PDF styling
 - Gantt PDF export
 - Baseline comparison
+- Internal comments on work packages, enabled per project
 - Sharing individual work packages with users outside the project
 - Automatic work-package subject generation
 - Exact time-entry restrictions
@@ -71,7 +72,7 @@ Build a production image from the repository root:
 
 ```bash
 docker build -f docker/prod/Dockerfile --target slim \
-  -t ghcr.io/set4npl/openproject:17.9.11-set4npl.1 .
+  -t ghcr.io/set4npl/openproject:17.9.11-set4npl.2 .
 ```
 
 For an all-in-one image matching OpenProject's bundled deployment shape, use
